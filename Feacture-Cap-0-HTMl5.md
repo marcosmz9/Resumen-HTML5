@@ -39,4 +39,4 @@ Google ya admite anotaciones de microdatos. incluso Microsoft, que rara vez se c
 
 Tim Berners-Lee inventó la World Wide Web a principios de la década de 1990. Después fundó el W3C para que actuara como garante de los estándares web, función que la organización ha desempeñado durante más de 15 años. Esto es lo que el W3C declaró sobre el futuro de los estándares web en julio de 2009:
 
-> Hoy, el Director anuncia que, una vez que expire el mandato del Grupo de Trabajo XHTML 2, como estaba previsto a finales de 2009, dicho mandato no se renovará. Con esta medida, y al aumentar los recursos del Grupo de Trabajo HTML , el W3C espera acelerar el progreso de HTML5 y clarificar su postura respecto al futuro de HTML .
+> Hoy, el Director anuncia que, una vez que expire el mandato del Grupo de Trabajo XHTML 2, como estaba previsto a finales de 2009, dicho mandato no se renovará. Con esta medida, y al aumentar los recursos del Grupo de Trabajo HTML , el W3C espera acelerar el progreso de HTML5 y clarificar su postura respecto al futuro de HTML.
